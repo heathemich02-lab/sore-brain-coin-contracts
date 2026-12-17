@@ -1,0 +1,6 @@
+PASS 15 source units match the pinned input.
+PASS compiled creation bytecode, runtime template, immutable references and ABI match.
+Compiler diagnostics: 0
+Compiler input SHA-256: 5f2c95aeb1ab9d9b6ff453a462ef50aec313d62181ec55ba11485f73bf2fd8d6
+Accepted creation Keccak-256: 0x1dc67eff36628c02ab6c3078cfd2cc41a1e2f9c2d39d7679c87e6b17cf65fceb
+Accepted runtime template Keccak-256: 0xe4596cc490f284cb08339af75f55951d25a75b20c9b698fa89ecffbbdf27e0e6
